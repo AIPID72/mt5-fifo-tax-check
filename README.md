@@ -4,6 +4,8 @@ A zero-dependency Python 3.8+ CLI utility that matches closed trades chronologic
 
 ## Key Features
 
+![Chronological Decimal FIFO Trade Tax Checker Demo](assets/demo_fifo_tax_check.gif)
+
 - **Strict Chronological FIFO:** Matches Long and Short openings across partial closes in exact timestamp order.
 - **Pro-Rata Fee Allocation:** Splits opening and closing commissions and swaps proportionally across partial lots without penny drift.
 - **Zero-Diff Reconciliation Proof:** Verifies that realized fees plus open inventory carry fees equal total input fees (`Reconciliation Diff: 0.00`).
