@@ -47,3 +47,8 @@ Need native MetaTrader 5 HTML, MetaTrader 4 Statement (EN/ES/DE/RU), and cTrader
 ## Recommended GitHub Topics SEO
 
 `agent-skills`, `claude-code`, `fifo`, `trading-tax`, `metatrader5`, `prop-firm`, `python`
+
+## Feedback, Broken Formats & Ratings
+
+- **Report a broken MT5/MT4 HTML or cTrader/Prop CSV:** Open a [Broken Format Issue](.github/ISSUE_TEMPLATE/broken_format.md) with the sanitized header row (no account numbers) or a [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md).
+- **Found this useful?** Star this repository so other quants can find it, and if you use the Windows offline utility (**MT4/MT5/cTrader Tax FIFO & Prop Payout Ledger**), an honest rating on [Microsoft Store (`9NVSWJXGX051`)](https://apps.microsoft.com/detail/9NVSWJXGX051) helps guide the next release.
